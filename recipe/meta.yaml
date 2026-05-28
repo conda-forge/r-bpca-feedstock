@@ -1,4 +1,4 @@
-{% set version = "1.4-3" %}
+{% set version = "1.5-0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/bpca_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/bpca/bpca_{{ version }}.tar.gz
-  sha256: 96937d9ab3b53e8939ef3e91c838ac70bdac0eb9f12dcd0bbe0ad6bc40a27983
+  sha256: be5d14e20f8a50291806f074c75886b16d287973120d35412a4adbecf9ee8d49
 
 build:
   number: 0
@@ -46,9 +46,7 @@ about:
   home: https://CRAN.R-project.org/package=bpca
   dev_url: https://github.com/jcfaria/bpca
   license: GPL-2.0-only
-  summary: Provides tools for creating 2D and 3D biplots of multivariate data based on principal
-    components analysis, together with diagnostics for reduction quality and enhanced
-    visualization of variables and objects.
+  summary: Provides tools for creating 2D and 3D biplots of multivariate data based on principal components analysis, together with diagnostics for reduction quality and enhanced visualization of variables and objects.
   license_family: GPL2
   license_file:
     - {{ environ["PREFIX"] }}/lib/R/share/licenses/GPL-2
